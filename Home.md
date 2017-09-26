@@ -1,0 +1,10 @@
+**人工智能入门性材料**
+
+1）medium上一篇关于机器学习的综合性介绍  
+https://medium.com/machine-learning-for-humans/why-machine-learning-matters-6164faf1df12
+
+2）Anderson-Horowitz 的AIplaybook  
+http://aiplaybook.a16z.com  
+这个系列篇幅不长，作者对行业及技术进展有相当的了解，写出的内容既深入浅出又重点突出。另外，正文外，reference里有大量的论文和优秀博客，也是很好的进阶参考。
+
+
