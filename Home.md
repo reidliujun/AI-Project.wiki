@@ -6,3 +6,5 @@
 这个系列篇幅不长，作者对行业及技术进展有相当的了解，写出的内容既深入浅出又重点突出。另外，正文外，reference里有大量的论文和优秀博客，也是很好的进阶参考。
 
 3.[Effective TensorFlow](https://github.com/vahidk/EffectiveTensorflow): Some good practices of tensorflow usage.
+
+4 [Kaggle](https://www.kaggle.com/datasets): Provided many interesting use cases of ai, e.g. [how to tell if a movie is successful or not based on 5000 IMDB movie data] (https://www.kaggle.com/deepmatrix/imdb-5000-movie-dataset) 
