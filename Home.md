@@ -7,4 +7,4 @@
 
 3.[Effective TensorFlow](https://github.com/vahidk/EffectiveTensorflow): Some good practices of tensorflow usage.
 
-4 [Kaggle](https://www.kaggle.com/datasets): Provided many interesting use cases of ai, e.g. [how to tell if a movie is successful or not based on 5000 IMDB movie data] (https://www.kaggle.com/deepmatrix/imdb-5000-movie-dataset) 
+4 [Kaggle](https://www.kaggle.com/datasets): Provided many interesting use cases of ai, e.g. [how to tell if a movie is successful or not based on 5000 IMDB movie data](https://www.kaggle.com/deepmatrix/imdb-5000-movie-dataset) 
