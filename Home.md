@@ -9,8 +9,8 @@
 
 4 [Kaggle](https://www.kaggle.com/datasets): Provided many interesting use cases of ai, e.g. [how to tell if a movie is successful or not based on 5000 IMDB movie data](https://www.kaggle.com/deepmatrix/imdb-5000-movie-dataset) 
 
-5.[chatbot1](wit.ai) 
+5.[chatbot1](wit.ai)   
 基于NLP基础算法，Facebook搭建的 Bot Framework
 
-6.[chatbot2](api.ai) 
+6.[chatbot2](api.ai)   
 Bot Framework的开创者，已被Google收购。具备相当的语料库积累，可以支持大量的场景对话，如金融，航班，日程助手等。
